@@ -30,7 +30,10 @@ Projects involving data manipulation, exploratory data analysis, visualisation a
 | Project | Description |
 |:---|:---|
 | [🎓 Honours Project](https://github.com/sametha-s/honours-project) | Meta-Learning Recommendation System for Imbalanced Classification |
-| [📈 S&P 500 Volatility Forecasting](https://github.com/sametha-s/sp500-volatility-forecasting) | Exploring and forecasting S&P 500 market volatility |
+| [S&P 500 Volatility Forecasting](https://github.com/sametha-s/sp500-volatility-forecasting) | Exploring and forecasting S&P 500 market volatility |
+| [Early-Warning Manufacturing Sector Distress](https://github.com/sametha-s/early-warning-sector-distress) | Early-Warning System with Streamlit Dashboard |
+| [Nasa API Dashboard](https://github.com/sametha-s/nasa-api-dashboard) | Using NASA API's to build a Streamlit Dashboard |
+| [TV Marketing Simple Linear Regression](https://github.com/sametha-s/simple-linear-reg-1) | Simple Linear Regression with Streamlit Dashboard |
 
 
 ---
@@ -49,9 +52,9 @@ Projects exploring statistical analysis, data manipulation, visualisation and pr
 
 | Project | Description |
 |:---|:---|
-| [🩷 Stroke Prediction using Logistic Regression](https://github.com/sametha-s/stroke_prediction_logit) | Exploring stroke prediction through logistic regression |
-| [✈️ "airquality" Dataset Analysis](https://github.com/sametha-s/airquality-analysis) | Analysing the "airquality" dataset in R with models, visualisation and transformations |
-| [🌳 "Trees" Dataset Analysis](https://github.com/sametha-s/trees-data-analysis) | Analysing the "Trees" Dataset in R - Linear Model Transformations |
+| [Stroke Prediction using Logistic Regression](https://github.com/sametha-s/stroke_prediction_logit) | Exploring stroke prediction through logistic regression |
+| ["airquality" Dataset Analysis](https://github.com/sametha-s/airquality-analysis) | Analysing the "airquality" dataset in R with models, visualisation and transformations |
+| ["Trees" Dataset Analysis](https://github.com/sametha-s/trees-data-analysis) | Analysing the "Trees" Dataset in R - Linear Model Transformations |
 
 ---
 
@@ -69,8 +72,8 @@ Projects involving relational databases, SQL queries and data exploration.
 
 | Project | Description |
 |:---|:---|
-| [🌷 International Debt Analysis](https://github.com/sametha-s/international-debt-analysis-sql) | Analysing international debt data using SQL queries |
-| [🎀 Olist Quick Analytics](https://github.com/sametha-s/olist-quick-analytics) | Data exploration and analytics using the Olist dataset |
+| [International Debt Analysis](https://github.com/sametha-s/international-debt-analysis-sql) | Analysing international debt data using SQL queries |
+| [Olist Quick Analytics](https://github.com/sametha-s/olist-quick-analytics) | Data exploration and analytics using the Olist dataset |
 
 ---
 
