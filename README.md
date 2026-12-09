@@ -53,8 +53,9 @@ Projects exploring statistical analysis, data manipulation, visualisation and pr
 | Project | Description |
 |:---|:---|
 | [Stroke Prediction using Logistic Regression](https://github.com/sametha-s/stroke_prediction_logit) | Exploring stroke prediction through logistic regression |
-| ["airquality" Dataset Analysis](https://github.com/sametha-s/airquality-analysis) | Analysing the "airquality" dataset in R with models, visualisation and transformations |
-| ["Trees" Dataset Analysis](https://github.com/sametha-s/trees-data-analysis) | Analysing the "Trees" Dataset in R - Linear Model Transformations |
+| ["airquality" Dataset Analysis](https://github.com/sametha-s/airquality-analysis) | Linear models, visualisation and transformations |
+| ["Trees" Dataset Analysis](https://github.com/sametha-s/trees-data-analysis) | Linear Model Transformations |
+| ["Weekly Sales Analysis"(https://github.come/sametha-s/weekly-sales-lm-R) | Outliers, Leverage, Influence and Sensitivity Analysis of Linear Models |
 
 ---
 
