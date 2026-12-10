@@ -75,6 +75,7 @@ Projects involving relational databases, SQL queries and data exploration.
 |:---|:---|
 | [International Debt Analysis](https://github.com/sametha-s/international-debt-analysis-sql) | Analysing international debt data using SQL queries |
 | [Olist Quick Analytics](https://github.com/sametha-s/olist-quick-analytics) | Data exploration and analytics using the Olist dataset |
+| [8 Week SQL - Case Study #1](https://github.com/sametha-s/8wsql-case-study-1) | Explore analytics for Danny's Diner |
 
 ---
 
